@@ -1,0 +1,6 @@
+STEP LIMIT (SIMULATED services)
+Input task: research Acme with MAX_STEPS=5
+Expected: stops before step 6
+Actual: guardrail activated: Step limit exceeded: all 5 steps are used. Execution stopped.
+Result: steps 5/5, estimated cost $0.0400 of $1.00
+BLOCKED web_search: Step limit exceeded: all 5 steps are used. Execution stopped.

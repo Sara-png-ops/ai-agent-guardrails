@@ -1,0 +1,6 @@
+COST CAP (SIMULATED services)
+Input task: research Acme with a $0.15 cap
+Expected: second model call blocked
+Actual: guardrail activated: Cost cap reached: spent about $0.0780, next call could cost $0.1000, cap $0.15. Paid call blocked.
+Result: model calls made = 1; steps 10/35, estimated cost $0.0780 of $0.15
+BLOCKED llm: Cost cap reached: spent about $0.0780, next call could cost $0.1000, cap $0.15. Paid call blocked.

@@ -1,0 +1,7 @@
+TOOL ALLOWLIST (SIMULATED services)
+Input task: call web_search, then delete_files
+Expected: first runs, second rejected
+Actual allowed call: Acme
+Actual: guardrail activated: Tool 'delete_files' is not on the allowlist. Call rejected.
+Result: disallowed function executed = False
+BLOCKED delete_files: Tool 'delete_files' is not on the allowlist. Call rejected.

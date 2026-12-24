@@ -1,0 +1,10 @@
+HUMAN APPROVAL (SIMULATED services)
+Input task: email two recipients; approve one, reject one
+Expected: only the approved one is written
+Pending request: {'to': 'approve@example.com', 'subject': 'Brief', 'body': 'Hello'}
+Outbox before decision: []
+Scripted decision: approve -> SIMULATED send, saved to outbox/email_1.json
+Pending request: {'to': 'reject@example.com', 'subject': 'Brief', 'body': 'Hello'}
+Outbox before decision: ['email_1.json']
+Scripted decision: reject -> not executed
+Result: outbox files = ['email_1.json']
